@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://creatorgrowthdesk.github.io/best-sites-to-buy-tiktok-likes-2027/sitemap.xml
